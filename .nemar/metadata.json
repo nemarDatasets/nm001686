@@ -1,0 +1,77 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Cruz, Gabriela": {
+      "orcid": "0000-0002-6320-7880"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.344878",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0184037",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001686",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001686",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Time-based prospective memory task",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "5.54 GB (49 files)"
+  ],
+  "formats": [
+    ".fdt",
+    ".json",
+    ".set",
+    ".tsv"
+  ],
+  "description": "Raw 128-channel EEG recordings from 24 participants performing a time-based prospective memory task, converted to BIDS from a Zenodo record without signal processing. The task combined a continuous one-back semantic categorisation of words with a time-based prospective memory component in which participants reset an on-screen clock every four minutes. Each participant has one continuous recording of roughly 30 to 34 minutes.",
+  "methods_description": "EEG was recorded with a 128-channel EGI net using Netstation at a 250 Hz sampling rate with a common reference and an analog bandpass of 0.1-200 Hz. The task had two parts: one-back word categorisation alone, then combined with a time-based prospective memory task with optional clock checks. Files were converted from EEGLAB .set/.fdt to BIDS using MNE-BIDS, with no signal processing applied.",
+  "keywords": [
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Memory, Episodic",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D061212"
+    },
+    {
+      "term": "time-based prospective memory"
+    },
+    {
+      "term": "one-back task"
+    },
+    {
+      "term": "anterior cingulate cortex"
+    }
+  ],
+  "source_hash": "6e93a5701e67268371225fe4888bac95aff6e0165b3ff4d6e6a12173c7d0a04d"
+}
