@@ -1,0 +1,5 @@
+{
+  "participant_id": {
+    "Description": "Participant label; sub-NN corresponds to source file SNN"
+  }
+}

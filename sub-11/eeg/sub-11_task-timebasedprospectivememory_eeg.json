@@ -1,0 +1,25 @@
+{
+  "TaskName": "time-based prospective memory task",
+  "Manufacturer": "Electrical Geodesics, Inc. (EGI)",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 250.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 1765.872,
+  "RecordingType": "continuous",
+  "EEGReference": "common",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 128,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "One-back semantic categorisation of words (ongoing task), alone in the first part and combined with a time-based prospective memory task (reset a clock every four minutes) in the second part, as described in the Zenodo record.",
+  "HardwareFilters": {
+    "AnalogBandpass": {
+      "HighPass_Hz": 0.1,
+      "LowPass_Hz": 200
+    }
+  }
+}

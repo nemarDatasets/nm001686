@@ -1,0 +1,19 @@
+{
+  "onset": {
+    "Description": "Onset of the event from the first data point",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration; zero for point markers",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Event label exactly as stored in the source EEGLAB event type field. The record gives no key for these labels, so no condition meanings are assigned here."
+  },
+  "value": {
+    "Description": "Integer index assigned by the converter to each distinct label within a recording; it is not a source trigger code and differs between recordings."
+  },
+  "sample": {
+    "Description": "Onset in samples, first sample is 0"
+  }
+}

@@ -1,0 +1,11 @@
+* annex.largefiles=(largerthan=100kb)
+*.html annex.largefiles=nothing
+*.json annex.largefiles=nothing
+*.tsv annex.largefiles=nothing
+*.vhdr annex.largefiles=nothing
+*.vmrk annex.largefiles=nothing
+README* annex.largefiles=nothing
+CHANGES annex.largefiles=nothing
+LICENSE annex.largefiles=nothing
+.bidsignore annex.largefiles=nothing
+.gitattributes annex.largefiles=nothing

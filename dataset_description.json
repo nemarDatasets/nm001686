@@ -1,0 +1,29 @@
+{
+  "Name": "Time-based prospective memory task",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Cruz, Gabriela"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.344878",
+      "URL": "https://doi.org/10.5281/zenodo.344878"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "Description": "Conversion of EEGLAB .set/.fdt files to BIDS; no signal processing applied"
+    }
+  ],
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "Ethical approval was obtained from the College of Science and Engineering Ethic Committee (CSE01307), and all participants provided informed consent prior to participation."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1371/journal.pone.0184037"
+  ]
+}
