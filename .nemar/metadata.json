@@ -1,11 +1,36 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Time-based prospective memory task",
+  "description": "Raw 128-channel EGI EEG recordings from 24 participants performing a time-based prospective memory task. The task combined a continuous one-back semantic categorisation of words with a time-based component of resetting an on-screen clock every four minutes. Data were converted from EEGLAB .set/.fdt files to BIDS without any signal processing.",
+  "methods_description": "EEG was recorded with a 128-channel EGI net using Netstation at a 250 Hz sampling rate with a common reference and an analog bandpass of 0.1 to 200 Hz. Each participant has one continuous recording of about 30 to 34 minutes. Participants first did a one-back word categorisation task alone, then did it together with a time-based prospective memory task, resetting a clock every four minutes with optional clock checks.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Cruz, Gabriela": {
       "orcid": "0000-0002-6320-7880"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Memory, Short-Term",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
+    },
+    {
+      "term": "time-based prospective memory"
+    },
+    {
+      "term": "one-back task"
+    },
+    {
+      "term": "anterior cingulate cortex"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.344878",
@@ -28,50 +53,21 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Time-based prospective memory task",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "5.54 GB (49 files)"
+    "10.93 GB (98 files)"
   ],
   "formats": [
     ".fdt",
     ".json",
+    ".md",
     ".set",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "Raw 128-channel EEG recordings from 24 participants performing a time-based prospective memory task, converted to BIDS from a Zenodo record without signal processing. The task combined a continuous one-back semantic categorisation of words with a time-based prospective memory component in which participants reset an on-screen clock every four minutes. Each participant has one continuous recording of roughly 30 to 34 minutes.",
-  "methods_description": "EEG was recorded with a 128-channel EGI net using Netstation at a 250 Hz sampling rate with a common reference and an analog bandpass of 0.1-200 Hz. The task had two parts: one-back word categorisation alone, then combined with a time-based prospective memory task with optional clock checks. Files were converted from EEGLAB .set/.fdt to BIDS using MNE-BIDS, with no signal processing applied.",
-  "keywords": [
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Memory, Episodic",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D061212"
-    },
-    {
-      "term": "time-based prospective memory"
-    },
-    {
-      "term": "one-back task"
-    },
-    {
-      "term": "anterior cingulate cortex"
-    }
-  ],
-  "source_hash": "6e93a5701e67268371225fe4888bac95aff6e0165b3ff4d6e6a12173c7d0a04d"
+  "source_hash": "dd36076f19013081406d79c0d34de1a6cebfa1fbb1d347a673abe9a806e2245f"
 }
