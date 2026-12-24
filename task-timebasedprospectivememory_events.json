@@ -15,5 +15,23 @@
   },
   "sample": {
     "Description": "Onset in samples, first sample is 0"
+  },
+  "ClockCategory": {
+    "Description": "The 'ClockCategory' field of the event structure (EEG.event) in the recording's .set file, copied unchanged (equal to the source record's S01-S24.set); the source record does not document it."
+  },
+  "ResetTime": {
+    "Description": "The 'ResetTime' field of the event structure (EEG.event) in the recording's .set file, copied unchanged (equal to the source record's S01-S24.set); the source record does not document it."
+  },
+  "ResetChunk": {
+    "Description": "The 'ResetChunk' field of the event structure (EEG.event) in the recording's .set file, copied unchanged (equal to the source record's S01-S24.set); the source record does not document it."
+  },
+  "CheckTime": {
+    "Description": "The 'CheckTime' field of the event structure (EEG.event) in the recording's .set file, copied unchanged (equal to the source record's S01-S24.set); the source record does not document it."
+  },
+  "CheckChunk": {
+    "Description": "The 'CheckChunk' field of the event structure (EEG.event) in the recording's .set file, copied unchanged (equal to the source record's S01-S24.set); the source record does not document it."
+  },
+  "CheckTimer": {
+    "Description": "The 'CheckTimer' field of the event structure (EEG.event) in the recording's .set file, copied unchanged (equal to the source record's S01-S24.set); the source record does not document it."
   }
 }

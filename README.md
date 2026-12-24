@@ -19,3 +19,7 @@ Ethics, quoted from the paper: “Ethical approval was obtained from the College
 Source: https://doi.org/10.5281/zenodo.344878 (Cruz, G., University of Glasgow, 2017). License: CC-BY-4.0.
 
 Conversion note: the .set headers were edited only to point to the renamed .fdt files and to blank the local file path and free-text comment stored by the acquisition software (they named the original acquisition file and a personal computer path). Signal samples, channel labels and event lists are unchanged (sample, channel and event counts verified against the source).
+
+## Per-event fields of the .set files (added in 1.0.1)
+
+Besides `type`, `latency`, `urevent` and `duration`, the event structure (`EEG.event`) of every `.set` file has six numeric fields: `ClockCategory`, `ResetTime`, `ResetChunk`, `CheckTime`, `CheckChunk` and `CheckTimer`, the same in the source record's `S01.set`-`S24.set`. `*_events.tsv` gives them as six columns, one value per event, copied unchanged (whole numbers without a decimal part, other values at full double precision). The source record does not document them; it describes the clock resets and clock checks of the prospective memory task. Evidence: `code/receipts/2026-12-24_event-fields.md`.
