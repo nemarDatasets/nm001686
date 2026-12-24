@@ -19,7 +19,7 @@
       "Description": "Conversion of EEGLAB .set/.fdt files to BIDS; no signal processing applied"
     }
   ],
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "EthicsApprovals": [
     "Ethical approval was obtained from the College of Science and Engineering Ethic Committee (CSE01307), and all participants provided informed consent prior to participation."
   ],
