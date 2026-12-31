@@ -1,2 +1,5 @@
+1.0.1 2026-12-24
+  - *_events.tsv: six columns from the .set event structure (ClockCategory, ResetTime, ResetChunk, CheckTime, CheckChunk, CheckTimer), described in task-timebasedprospectivememory_events.json; README section 'Per-event fields of the .set files'. Receipt: code/receipts/2026-12-24_event-fields.md.
+
 1.0.0 2026-12-15
   - Initial conversion from https://doi.org/10.5281/zenodo.344878 (Zenodo record, published 2017-02-28); see README.
