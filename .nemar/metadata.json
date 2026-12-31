@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Time-based prospective memory task",
-  "description": "Raw 128-channel EGI EEG recordings from 24 participants performing a time-based prospective memory task. The task combined a continuous one-back semantic categorisation of words with a time-based component of resetting an on-screen clock every four minutes. Data were converted from EEGLAB .set/.fdt files to BIDS without any signal processing.",
-  "methods_description": "EEG was recorded with a 128-channel EGI net using Netstation at a 250 Hz sampling rate with a common reference and an analog bandpass of 0.1 to 200 Hz. Each participant has one continuous recording of about 30 to 34 minutes. Participants first did a one-back word categorisation task alone, then did it together with a time-based prospective memory task, resetting a clock every four minutes with optional clock checks.",
+  "description": "Raw 128-channel EEG recordings from 24 participants performing a time-based prospective memory task, converted to BIDS without signal processing. The task combined a continuous one-back semantic categorisation of words with a time-based prospective memory component in which participants reset an on-screen clock every four minutes, with optional clock checks. The data support investigation of the neural correlates of prospective memory monitoring.",
+  "methods_description": "EEG was recorded with a 128-channel EGI net using Netstation at a 250 Hz sampling rate with an analog bandpass of 0.1 to 200 Hz and a common reference. Each participant has one continuous recording of about 30 to 34 minutes: a one-back categorisation task alone, followed by the same task combined with time-based prospective memory. Event markers are stored as trial_type labels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,10 +16,10 @@
       "term": "EEG"
     },
     {
-      "term": "Memory, Short-Term",
+      "term": "Memory, Episodic",
       "subject_scheme": "MeSH",
       "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D061212"
     },
     {
       "term": "time-based prospective memory"
@@ -29,6 +29,9 @@
     },
     {
       "term": "anterior cingulate cortex"
+    },
+    {
+      "term": "EGI 128-channel"
     }
   ],
   "related_identifiers": [
@@ -65,9 +68,9 @@
     ".fdt",
     ".json",
     ".md",
+    ".py",
     ".set",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "dd36076f19013081406d79c0d34de1a6cebfa1fbb1d347a673abe9a806e2245f"
+  "source_hash": "c2fa063442fb2d79b1cb603bb59aeab109d7fc24f9e467ab26347e8a28bf9726"
 }
